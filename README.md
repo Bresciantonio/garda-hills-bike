@@ -1,4 +1,3 @@
-[Pamphlet dinaclub – Garda Hills Bike.html](https://github.com/user-attachments/files/35567365/Pamphlet.dinaclub.Garda.Hills.Bike.html)
 <!DOCTYPE html>
 <html>
 <head>
